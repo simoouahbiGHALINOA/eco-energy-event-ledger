@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "eco-energy-event-ledger"
 version = "1.0.0"
-description = "A durable event-ledger service using append-only records and deterministic integrity verification."
+description = "An offline append-only provenance ledger for energy operations events."
 requires-python = ">=3.11"
 
 [project.optional-dependencies]
