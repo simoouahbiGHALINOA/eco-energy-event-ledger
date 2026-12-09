@@ -1,24 +1,23 @@
-"""Run a synthetic meter-reading ledger example."""
+"""Run a self-contained, offline energy provenance example."""
 
-import gc
-import os
-from tempfile import mkstemp
-
-from . import EcoEnergyEventLedgerStore
+from . import EnergyEventLedger
 
 
 def main() -> None:
-    descriptor, database = mkstemp(suffix=".sqlite")
-    os.close(descriptor)
-    try:
-        store = EcoEnergyEventLedgerStore(database)
-        record = store.append({"kind": "meter-reading", "status": "active"})
-        print(record)
-        print(f"verified={store.verify()}")
-    finally:
-        gc.collect()
-        if os.path.exists(database):
-            os.unlink(database)
+    ledger = EnergyEventLedger(":memory:")
+    record = ledger.append(
+        {
+            "event_id": "evt-demo-001",
+            "asset_id": "solar-north-01",
+            "event_type": "meter_reading",
+            "occurred_at": "2026-01-15T10:30:00Z",
+            "source": "site-meter-gateway",
+            "source_record_id": "meter-84721",
+            "details": {"value": 124.5, "unit": "kWh", "meter": "MTR-9"},
+        }
+    )
+    print(record)
+    print(f"ledger_verified={ledger.verify()}")
 
 
 if __name__ == "__main__":
