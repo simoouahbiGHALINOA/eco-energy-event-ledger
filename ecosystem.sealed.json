@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-energy-event-ledger",
+  "iv": "Oj8b2k-hfVGkDl-C",
+  "authTag": "DscKibW_Uw3ST7FUuATXyw",
+  "ciphertext": "LbUfIY6skFBvja3L4L9LXHtA0GsKAk7P4KG4TJd9LSMwGJZg2ApihBHM_Df9yOy0aqBD0wj8s4P2tIPkqhEQSKuIY1iwqFtyOkVfarAnRhmDvIGma0itptwIp83TYfrfcC7stGuAwMAXEgiBx-kPm_j5kZ8JKe2pqIF7ao6WuaydJqfMdnMKEOQIjr8IPzj3rnzVv6vhZm-Q3rLe84j34v17hmeFz_WCGjQizGUoawVtn_kdsHiONpJuFm2WXZGQyCAxH9Onrf5GLRO4XFedT2lU-BzIHg2U6wwCtjbzYTnQnYBsmkxX4IEo7MK_0XQMR-bDzcMU7-nzmctkMHsKtDMMjFa_Jev4nFTzz5GmQkw-OMEKPdAwPRyYzMI6b74deH5YPDlogE5PKhgvv-pJ_E5G_OeKbEIQSelzzdFh5IWhQQ4QUTBYHoLcWdzzKdZ8Qt61gogt1FKrTjhVNtajTRZFZ6S2-gVXnKIq9KO-CQdsWGStJtPdLprKoHUsriKHvgpoGF4nogMGnEfpFACILJNWtFQ1StVSW3o6C3hMc1W8Nxx6V0e6KxPUtBeeG6RyjYO1SVj8f7dAeN9c_tSyCU0BfEG-teWIyLRTvh0RNXzZFga0C9ZPO6XQxalr7zqU95EpMPWWDR7eTOETtcDQaQRpfWU2V9qPKjf0HsCRoiUAGDHec7HOqX1jNDedq_GJWMDVkzsj1rx8rJ2PiHTQ-03IEj3LQKYzTggO01id3HM1svW-4Bgdi2coog",
+  "encryptedAt": "2026-12-11T06:54:22.381Z"
+}
