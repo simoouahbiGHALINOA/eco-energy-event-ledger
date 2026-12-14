@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-energy-event-ledger) | [README](https://github.com/simoouahbiGHALINOA/eco-energy-event-ledger#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-energy-event-ledger/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## ⚡️ Energy Event Ledger
+
+**About 🔌:** Append-only SQLite ledger for validated energy events 📜 with provenance and hash-chain verification. | ECO-SYS
+
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-energy-event-ledger/](https://simoouahbighalinoa.github.io/eco-energy-event-ledger/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧆
+
+🦓 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
