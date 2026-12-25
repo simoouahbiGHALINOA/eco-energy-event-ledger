@@ -1,5 +1,5 @@
 {
-  "name": "eco-energy-event-ledger",
+  "name": "@eco/energy-event-ledger",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
